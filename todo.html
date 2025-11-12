@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To‑Do List</title>
+  <link rel="stylesheet" href="todo.css" />
+</head>
+<body>
+  <main class="todo-app" aria-live="polite">
+    <h1 class="app-title">To‑Do List</h1>
+
+    <section class="new-task">
+      <input id="new-task-input" class="input" type="text" placeholder="What do you need to do?" aria-label="New task">
+      <button id="add-task-btn" class="btn primary">Add</button>
+    </section>
+
+    <section class="toolbar">
+      <div class="filters" role="radiogroup" aria-label="Filter tasks">
+        <button class="filter-btn active" data-filter="all" role="radio" aria-checked="true">All</button>
+        <button class="filter-btn" data-filter="active" role="radio" aria-checked="false">Active</button>
+        <button class="filter-btn" data-filter="completed" role="radio" aria-checked="false">Completed</button>
+      </div>
+
+      <div class="actions">
+        <button id="clear-completed" class="btn">Clear completed</button>
+        <button id="clear-all" class="btn danger">Clear all</button>
+      </div>
+    </section>
+
+    <section class="list-wrap">
+      <ul id="task-list" class="task-list" aria-label="To‑do tasks"></ul>
+    </section>
+
+    <section class="footer">
+      <div id="items-left" class="items-left">0 items left</div>
+      <div class="hint">Tip: Drag to reorder • Double-click to edit</div>
+    </section>
+  </main>
+
+  <script src="todo.js"></script>
+</body>
+</html>
